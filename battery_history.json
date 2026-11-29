@@ -1,0 +1,67 @@
+[
+  {
+    "timestamp": "2026-11-29T01:23:29.270455+00:00",
+    "devices": {
+      "basike_ba_key308": {
+        "connected": true,
+        "battery_pct": 50
+      },
+      "attack_shark_x11": {
+        "connected": true,
+        "battery_pct": 78
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-29T01:30:01.479575+00:00",
+    "devices": {
+      "basike_ba_key308": {
+        "connected": true,
+        "battery_pct": 50
+      },
+      "attack_shark_x11": {
+        "connected": true,
+        "battery_pct": 78
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-29T01:31:03.576763+00:00",
+    "devices": {
+      "basike_ba_key308": {
+        "connected": true,
+        "battery_pct": 50
+      },
+      "attack_shark_x11": {
+        "connected": true,
+        "battery_pct": 78
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-29T01:31:47.557797+00:00",
+    "devices": {
+      "basike_ba_key308": {
+        "connected": true,
+        "battery_pct": 50
+      },
+      "attack_shark_x11": {
+        "connected": true,
+        "battery_pct": 78
+      }
+    }
+  },
+  {
+    "timestamp": "2026-11-29T01:35:11.954869+00:00",
+    "devices": {
+      "basike_ba_key308": {
+        "connected": true,
+        "battery_pct": 50
+      },
+      "attack_shark_x11": {
+        "connected": true,
+        "battery_pct": 78
+      }
+    }
+  }
+]

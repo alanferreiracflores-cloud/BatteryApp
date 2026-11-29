@@ -1,0 +1,47 @@
+{
+  "updated_at": "2026-11-29T01:35:11.954869+00:00",
+  "devices": {
+    "basike_ba_key308": {
+      "device_id": "basike_ba_key308",
+      "name": "Basike Ba-Key308",
+      "vid": "0x260D",
+      "pid": "0x0042",
+      "connected": true,
+      "battery_pct": 50,
+      "raw_hex": "00 85 00 00 00 00 00 00 00 00 00 00",
+      "cached_pct": false
+    },
+    "attack_shark_x11": {
+      "device_id": "attack_shark_x11",
+      "name": "Attack Shark X11",
+      "vid": "0x1D57",
+      "pid": "0xFA60",
+      "connected": true,
+      "battery_pct": 78,
+      "raw_hex": "03 55 40 01 4E",
+      "cached_pct": false
+    }
+  },
+  "items": [
+    {
+      "device_id": "basike_ba_key308",
+      "name": "Basike Ba-Key308",
+      "vid": "0x260D",
+      "pid": "0x0042",
+      "connected": true,
+      "battery_pct": 50,
+      "raw_hex": "00 85 00 00 00 00 00 00 00 00 00 00",
+      "cached_pct": false
+    },
+    {
+      "device_id": "attack_shark_x11",
+      "name": "Attack Shark X11",
+      "vid": "0x1D57",
+      "pid": "0xFA60",
+      "connected": true,
+      "battery_pct": 78,
+      "raw_hex": "03 55 40 01 4E",
+      "cached_pct": false
+    }
+  ]
+}
